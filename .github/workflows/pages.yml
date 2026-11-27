@@ -22,5 +22,7 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: game
+      - name: Wait for artifact to propagate
+        run: sleep 30
       - id: deployment
         uses: actions/deploy-pages@v4
