@@ -1,3 +1,8 @@
+// Turkey Escape: Thanksgiving Run — Entrypoint & Dossier Builder
+// This program prepares the deliverable bundle for submission.
+// It copies static game files and screenshots to the output directory
+// and generates dossier.json using the makefun-game build module.
+
 // A working turkey-run-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
